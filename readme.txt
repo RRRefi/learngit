@@ -1,1 +1,1 @@
-study now
+restudy now
